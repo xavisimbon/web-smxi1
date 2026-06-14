@@ -1,0 +1,13 @@
+# Sistema operatiu
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Dependències, si en el futur s'utilitza Node
+node_modules/
+
+# Fitxers temporals
+*.log

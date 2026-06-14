@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projecte web SMX I1 publicat a GitHub i desplegat online." />
+  <title>Projecte Web SMX I1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <h1 class="logo">Web SMX I1</h1>
+      <ul class="menu">
+        <li><a href="#inici">Inici</a></li>
+        <li><a href="#projecte">Projecte</a></li>
+        <li><a href="#tecnologies">Tecnologies</a></li>
+        <li><a href="#contacte">Contacte</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inici" class="hero">
+      <div class="hero-content">
+        <p class="tag">Projecte web publicat online</p>
+        <h2>Benvingut al meu projecte web</h2>
+        <p>
+          Aquesta pàgina forma part de l’activitat de publicació del projecte web a GitHub
+          i desplegament online mitjançant GitHub Pages o Netlify.
+        </p>
+        <a class="button" href="#projecte">Veure projecte</a>
+      </div>
+    </section>
+
+    <section id="projecte" class="section">
+      <h2>Descripció del projecte</h2>
+      <p>
+        El projecte consisteix en una pàgina web estàtica creada amb HTML, CSS i JavaScript.
+        L’objectiu és demostrar que el projecte es pot allotjar en un repositori GitHub,
+        documentar-se correctament amb un fitxer README i publicar-se a Internet.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <h3>GitHub</h3>
+          <p>El codi font del projecte està disponible en un repositori públic.</p>
+        </article>
+
+        <article class="card">
+          <h3>Desplegament</h3>
+          <p>La web es pot consultar online des d’un navegador web.</p>
+        </article>
+
+        <article class="card">
+          <h3>Verificació</h3>
+          <p>S’ha comprovat que la pàgina carrega i que la navegació funciona.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tecnologies" class="section alt">
+      <h2>Tecnologies utilitzades</h2>
+      <ul class="tech-list">
+        <li>HTML5 per a l’estructura de la pàgina.</li>
+        <li>CSS3 per al disseny visual i l’adaptació responsive.</li>
+        <li>JavaScript per a la interacció bàsica.</li>
+        <li>GitHub per al control de versions i publicació del codi.</li>
+        <li>GitHub Pages o Netlify per al desplegament online.</li>
+      </ul>
+    </section>
+
+    <section id="contacte" class="section">
+      <h2>Comprovació de funcionament</h2>
+      <p>
+        Prem el botó següent per verificar que JavaScript funciona correctament.
+      </p>
+      <button id="checkButton" class="button">Comprovar funcionament</button>
+      <p id="result" class="result"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Projecte Web SMX I1 - Xavi Garcia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
